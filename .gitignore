@@ -1,0 +1,27 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Hugging Face / Model Files
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.h5
+.cache/
+
+# Logs
+*.log
